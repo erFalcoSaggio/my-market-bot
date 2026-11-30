@@ -1,7 +1,6 @@
 {
   "alerts": {
-    "NVDA:drawdown": "2026-11-30T01:09:04.307735+00:00",
-    "GOOGL:drawdown": "2026-11-28T20:46:21.729825+00:00"
+    "NVDA:drawdown": "2026-11-30T01:09:04.307735+00:00"
   },
   "initialized": true,
   "last_weekly": "2026-W46"
